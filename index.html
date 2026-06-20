@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Generator 🔐</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <div class="lock-icon">🔐</div>
+
+      <h1>Password Generator</h1>
+
+      <p class="subtitle">
+        Create strong, secure passwords instantly
+      </p>
+    </div>
+
+    <div class="password-box">
+
+      <input
+        type="text"
+        id="password"
+        class="password-input"
+        readonly
+        placeholder="Click Generate to create a password..."
+      >
+
+      <button
+        id="copyBtn"
+        class="copy-btn"
+      >
+        <span id="copyIcon">📋</span>
+        <span id="copyText">Copy</span>
+      </button>
+
+    </div>
+
+    <div class="strength-section">
+
+      <div class="strength-bar-track">
+        <div
+          id="strengthBar"
+          class="strength-bar-fill"
+        ></div>
+      </div>
+
+      <span
+        id="strengthLabel"
+        class="strength-label"
+      >
+        Strength
+      </span>
+
+    </div>
+
+    <div class="control-card">
+
+      <div class="control-header">
+        <label
+          for="lengthSlider"
+          class="control-label"
+        >
+          Password Length
+        </label>
+
+        <span
+          id="lengthValue"
+          class="length-badge"
+        >
+          12
+        </span>
+      </div>
+
+      <input
+        type="range"
+        id="lengthSlider"
+        class="slider"
+        min="6"
+        max="25"
+        value="12"
+      >
+
+      <div class="slider-ticks">
+        <span>6</span>
+        <span>12</span>
+        <span>18</span>
+        <span>25</span>
+      </div>
+
+    </div>
+
+    <div class="options-card">
+
+      <p class="options-title">
+        Include Characters
+      </p>
+
+      <div class="options-grid">
+
+        <label class="option-label">
+
+          <input
+            type="checkbox"
+            id="uppercase"
+            class="option-checkbox"
+            checked
+          >
+
+          <div class="option-box">
+            <span class="option-icon">🔠</span>
+            <span class="option-text">
+              Uppercase
+            </span>
+            <span class="option-sub">
+              A - Z
+            </span>
+          </div>
+
+        </label>
+
+        <label class="option-label">
+
+          <input
+            type="checkbox"
+            id="lowercase"
+            class="option-checkbox"
+            checked
+          >
+
+          <div class="option-box">
+            <span class="option-icon">🔡</span>
+            <span class="option-text">
+              Lowercase
+            </span>
+            <span class="option-sub">
+              a - z
+            </span>
+          </div>
+
+        </label>
+
+        <label class="option-label">
+
+          <input
+            type="checkbox"
+            id="numbers"
+            class="option-checkbox"
+            checked
+          >
+
+          <div class="option-box">
+            <span class="option-icon">🔢</span>
+            <span class="option-text">
+              Numbers
+            </span>
+            <span class="option-sub">
+              0 - 9
+            </span>
+          </div>
+
+        </label>
+
+        <label class="option-label">
+
+          <input
+            type="checkbox"
+            id="symbols"
+            class="option-checkbox"
+            checked
+          >
+
+          <div class="option-box">
+            <span class="option-icon">✳️</span>
+            <span class="option-text">
+              Symbols
+            </span>
+            <span class="option-sub">
+              ! @ # $
+            </span>
+          </div>
+
+        </label>
+
+      </div>
+
+    </div>
+
+    <button
+      id="generateBtn"
+      class="generate-btn"
+    >
+      <span class="btn-icon">🔄</span>
+      Generate Password
+    </button>
+
+    <div class="info">
+
+      <p>
+        Created by
+        <strong>Khushi Arora</strong>
+      </p>
+
+      <p class="email">
+        arorakhushi1603@gmail.com
+      </p>
+
+      <a
+        href="https://digitalheroesco.com"
+        target="_blank"
+        class="digital-link"
+      >
+        <button
+          class="digital-btn"
+          type="button"
+        >
+          🦸 Built for Digital Heroes
+        </button>
+      </a>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
